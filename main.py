@@ -1,4 +1,4 @@
 from home import open_home
 
-if _name_ == "_main_":
+if __name__ == "_main_":
     open_home()
